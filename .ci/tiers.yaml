@@ -49,9 +49,6 @@ overrides:
   - path: fine-tuning/Summarization_LongContext_Finetuning.ipynb
     tier: excluded
     reason: Long-context fine-tuning job; multi-hour and expensive.
-  - path: evaluations/Optimizing_LLM_Judges.ipynb
-    tier: excluded
-    reason: Launches two paid DPO fine-tuning jobs after the baseline evals.
 
   # --- Excluded: batch jobs at scale / unbounded wall clock ---
   - path: inference/batch/Batch_Inference_Evals.ipynb
@@ -105,19 +102,3 @@ overrides:
     tier: monthly
     timeout: 1500
     reason: Long-context summarization over a corpus; high token spend.
-  - path: evaluations/Classification_Evals.ipynb
-    tier: monthly
-    timeout: 1500
-    reason: Runs platform evaluation jobs; long poll times and per-run cost.
-  - path: evaluations/Compare_Evals.ipynb
-    tier: monthly
-    timeout: 1500
-    reason: Runs platform evaluation jobs; long poll times and per-run cost.
-  - path: evaluations/Prompt_Evals.ipynb
-    tier: monthly
-    timeout: 1500
-    reason: Runs platform evaluation jobs; long poll times and per-run cost.
-  - path: evaluations/GEPA_Optimization.ipynb
-    tier: monthly
-    timeout: 1500
-    reason: Prompt-optimization loop; many LLM calls per run.
