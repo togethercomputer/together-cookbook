@@ -17,3 +17,8 @@ Notebooks in this folder are no longer maintained. They were archived because th
 | [Together Open Data Science Agent](DataScienceAgent/Together_Open_DataScience_Agent.ipynb) | 2026-09 | Built on Together Code Interpreter, which has been removed from the platform. |
 | [OpenEnv Code Interpreter](OpenEnv_Code_Interpreter/README.md) | 2026-09 | An OpenEnv environment wrapping Together Code Interpreter, which has been removed from the platform. |
 | [Getting Started with Llama 4](Getting_started_with_Llama4.ipynb) | 2026-09 | Llama 4-era getting-started content, superseded by current model quickstarts in the [docs Guides tab](https://docs.together.ai/docs/guides). |
+| [Classification Evals](Classification_Evals.ipynb) | 2026-12 | Built on the Evaluations API (`client.evals.*`), which has been removed from the platform. |
+| [Compare Evals](Compare_Evals.ipynb) | 2026-12 | Same removed Evaluations API. |
+| [Prompt Evals](Prompt_Evals.ipynb) | 2026-12 | Same removed Evaluations API. |
+| [Optimizing LLM Judges](Optimizing_LLM_Judges.ipynb) | 2026-12 | Same removed Evaluations API. |
+| [GEPA Optimization](GEPA_Optimization.ipynb) | 2026-12 | Same removed Evaluations API. |
