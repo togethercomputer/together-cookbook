@@ -1,0 +1,115 @@
+name: Check Cookbook Website Links
+
+# Verifies that links on https://www.together.ai/cookbooks pointing into this
+# repository still resolve on `main`:
+# - On pull requests: fails only if the PR moves, renames, or deletes a file
+#   that is currently linked from together.ai/cookbooks (pre-existing website
+#   drift is logged as informational so unrelated PRs aren't blocked).
+# - On weekly schedule / manual dispatch: checks every link on the website and
+#   posts a Slack alert to the same channel used by execute-examples.yml when
+#   any link is broken.
+
+on:
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 9 * * 1" # Mondays 09:00 UTC
+
+permissions:
+  contents: read
+
+jobs:
+  check-cookbook-links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+
+      - name: Fetch PR base commit
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          auth=$(printf 'x-access-token:%s' "$GITHUB_TOKEN" | base64 -w0)
+          git -c "http.extraheader=AUTHORIZATION: basic $auth" \
+            fetch --no-tags --depth=1 origin "$BASE_SHA"
+
+      - name: Setup Python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: "3.12"
+
+      - name: Check together.ai/cookbooks links
+        id: check
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          set +e
+          args=()
+          if [ "$EVENT_NAME" = "pull_request" ]; then
+            args+=(--base-ref "$BASE_SHA" --allow-fetch-error)
+          fi
+          out=$(python .ci/check_cookbook_links.py "${args[@]}" 2>&1)
+          code=$?
+          echo "$out"
+          delim="EOF_$(date +%s)_$$"
+          {
+            echo "status=$code"
+            echo "output<<$delim"
+            echo "$out"
+            echo "$delim"
+          } >> "$GITHUB_OUTPUT"
+          exit 0
+
+      - name: Notify Slack on broken links
+        if: steps.check.outputs.status != '0' && github.event_name != 'pull_request'
+        env:
+          SLACK_BOT_TOKEN: ${{ secrets.SLACK_BOT_TOKEN }}
+          SCRIPT_OUTPUT: ${{ steps.check.outputs.output }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          if [ -z "$SLACK_BOT_TOKEN" ]; then
+            echo "SLACK_BOT_TOKEN not configured, skipping"
+            exit 0
+          fi
+
+          summary=$(echo "$SCRIPT_OUTPUT" | grep -E '^Checked:' | tail -1)
+          if [ -z "$summary" ]; then
+            summary="The link check failed before producing a summary."
+          fi
+
+          all_fails=$(echo "$SCRIPT_OUTPUT" | grep -E '^\s*\[FAIL\]' || true)
+          total_fails=$(echo "$all_fails" | grep -c '\[FAIL\]' || true)
+          fails=$(echo "$all_fails" | head -10)
+          if [ "$total_fails" -gt 10 ]; then
+            more=$((total_fails - 10))
+            fails="${fails}"$'\n'"  ...and ${more} more (see run logs)"
+          fi
+
+          message=$(jq -n \
+            --arg header ":warning: *Broken links detected on <https://www.together.ai/cookbooks|together.ai/cookbooks>*" \
+            --arg body "$summary" \
+            --arg fails "$fails" \
+            --arg link "<$RUN_URL|View run>" \
+            '$header + "\n" + $body + (if $fails != "" then "\n```" + $fails + "```" else "" end) + "\n" + $link')
+
+          payload=$(jq -n --arg ch "C0AAK47PW3H" --argjson text "$message" '{channel: $ch, text: $text}')
+          resp=$(curl -s -X POST https://slack.com/api/chat.postMessage \
+            -H "Authorization: Bearer $SLACK_BOT_TOKEN" \
+            -H "Content-Type: application/json" \
+            -d "$payload")
+          if ! echo "$resp" | jq -e '.ok' > /dev/null; then
+            echo "Slack notification failed: $resp"
+            exit 1
+          fi
+
+      - name: Fail job on broken links
+        if: steps.check.outputs.status != '0'
+        run: |
+          echo "Broken links found for https://www.together.ai/cookbooks. See the logs above."
+          exit 1
