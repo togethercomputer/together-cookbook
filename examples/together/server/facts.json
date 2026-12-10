@@ -8,17 +8,14 @@
   },
   "identity": {
     "knowledge_cutoff": "2026-04-30",
-    "snapshots": [
-      "gpt-6.1-sol"
-    ],
-    "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol",
+    "source": "https://docs.together.ai",
     "basis": "published"
   },
   "limit": {
     "context": 1000000,
     "input": 922000,
     "output": 8192,
-    "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol",
+    "source": "https://docs.together.ai",
     "basis": "published"
   },
   "modalities": {
@@ -29,7 +26,7 @@
     "output": [
       "text"
     ],
-    "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol",
+    "source": "https://docs.together.ai",
     "basis": "published"
   },
   "capabilities": [
@@ -51,7 +48,7 @@
       "max"
     ],
     "default": "medium",
-    "source": "https://developers.openai.com/api/docs/models/gpt-6.1-sol",
+    "source": "https://docs.together.ai",
     "basis": "published",
     "can_disable": false,
     "note": "The documented levels do not include none."
