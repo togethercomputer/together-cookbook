@@ -55,7 +55,9 @@ def run_turn(messages):
 
 def main():
     console.print(f"[bold]Coding agent[/bold] in {workspace}")
-    console.print("Ask for a change, or enter q to quit.", style="bright_black")
+    console.print(
+        "Ask for a change, or enter q to quit.", style="bright_black"
+    )
     messages = [{"role": "system", "content": SYSTEM_PROMPT}]
 
     while True:

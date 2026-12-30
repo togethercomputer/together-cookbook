@@ -29,7 +29,8 @@ def list_files(path="."):
     files = [
         str(file.relative_to(workspace))
         for file in sorted(resolve(path).rglob("*"))
-        if file.is_file() and not SKIP.search(f"/{file.relative_to(workspace)}")
+        if file.is_file()
+        and not SKIP.search(f"/{file.relative_to(workspace)}")
     ]
     return "\n".join(files) or "No files found."
 

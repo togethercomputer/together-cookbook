@@ -17,6 +17,7 @@ export function handleCall(twilio: WebSocket) {
   let streamSid = "";
   let isResponding = false; // from the start of an answer until the caller has heard it
   let turn = new AbortController();
+  let turnCount = 0;
 
   const send = (message: object) => twilio.send(JSON.stringify({ ...message, streamSid }));
 
@@ -26,6 +27,7 @@ export function handleCall(twilio: WebSocket) {
     turn = new AbortController();
     isResponding = true;
     const { signal } = turn;
+    const name = `turn-${++turnCount}`;
     const sentences = messages.length === 1 ? [GREETING] : reply(messages, signal);
     const message: Message = { role: "assistant", content: "" };
 
@@ -38,7 +40,7 @@ export function handleCall(twilio: WebSocket) {
         send({ event: "media", media: { payload: audio.toString("base64") } });
       }
       // Twilio sends this mark back when the caller has heard everything before it
-      send({ event: "mark", mark: { name: "end-of-turn" } });
+      send({ event: "mark", mark: { name } });
     } catch (error) {
       if (!signal.aborted) console.error(error);
     }
@@ -73,7 +75,7 @@ export function handleCall(twilio: WebSocket) {
       respond();
     } else if (message.event === "media") {
       transcriber.send(Buffer.from(message.media.payload, "base64"));
-    } else if (message.event === "mark") {
+    } else if (message.event === "mark" && message.mark.name === `turn-${turnCount}`) {
       isResponding = false;
     }
   });
