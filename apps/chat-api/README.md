@@ -10,13 +10,20 @@ A small chat API in front of Together AI, ready to deploy to [Render](https://re
 
 ## Run the API
 
-Get the code and set your API key:
+The API uses two keys:
+
+- `TOGETHER_API_KEY` is your Together AI API key. The server uses it to call Together AI, and callers of your API never see it.
+- `CHAT_API_KEY` is a password for your own API. You choose its value, and the server refuses any chat request that doesn't include it. It doesn't come from Together AI.
+
+Get the code and set your Together AI API key:
 
 ```bash
 git clone --depth 1 https://github.com/togethercomputer/together-cookbook.git
 cd together-cookbook/apps/chat-api
 export TOGETHER_API_KEY=<your_together_key>
 ```
+
+The start commands below set `CHAT_API_KEY` to `local-test-key`, a made-up value for testing on your computer. You can use any other value, as long as you send the same one in your requests.
 
 Start the TypeScript version:
 
@@ -33,7 +40,7 @@ cd python
 CHAT_API_KEY=local-test-key uv run --with-requirements requirements.txt uvicorn main:app --port 3000
 ```
 
-In a second terminal, send it a message:
+In a second terminal, send it a message. The `Authorization` header holds the `CHAT_API_KEY` value that you started the server with:
 
 ```bash
 curl http://localhost:3000/chat \
@@ -44,7 +51,7 @@ curl http://localhost:3000/chat \
 
 ## Deploy it to Render
 
-Copy the files in `typescript` or `python` to the root of a Git repository of your own, and push it. In the [Render Dashboard](https://dashboard.render.com/), select **New** > **Blueprint**, connect the repository, and enter your Together API key when Render asks for it. Render creates a random `CHAT_API_KEY` for the callers of your API.
+Copy the files in `typescript` or `python` to the root of a Git repository of your own, and push it. In the [Render Dashboard](https://dashboard.render.com/), select **New** > **Blueprint**, connect the repository, and enter your Together API key when Render asks for it. Render creates a random `CHAT_API_KEY` to replace the test value. To call the deployed API, copy the key from the service's **Environment** page.
 
 Keep `CHAT_API_KEY` in server-side code, because anyone who has it can spend your Together AI credits.
 
