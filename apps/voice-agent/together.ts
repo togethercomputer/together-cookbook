@@ -30,7 +30,7 @@ export function transcribe(caller: {
     if (event.type === "conversation.item.input_audio_transcription.delta") {
       if (event.delta.trim()) caller.onSpeech();
     } else if (event.type === "conversation.item.input_audio_transcription.completed") {
-      if (event.transcript.trim()) caller.onTurnEnd(event.transcript.trim());
+      caller.onTurnEnd(event.transcript.trim());
     }
   });
   socket.on("error", (error) => console.error("Speech-to-text:", error.message));

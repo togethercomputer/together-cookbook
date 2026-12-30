@@ -60,6 +60,15 @@ def edit_file(path, old_text, new_text):
     return f"Saved {path}."
 
 
+def stop(process):
+    """Stop a command and everything it started."""
+    if os.name == "nt":
+        kill = ["taskkill", "/F", "/T", "/PID", str(process.pid)]
+        subprocess.run(kill, capture_output=True)
+    else:
+        os.killpg(process.pid, signal.SIGKILL)
+
+
 def run_command(command):
     if not Confirm.ask(f"Run [bold]{escape(command)}[/bold]?", default=True):
         return "The user declined to run this command."
@@ -71,17 +80,17 @@ def run_command(command):
         stdout=subprocess.PIPE,
         stderr=subprocess.STDOUT,
         text=True,
-        start_new_session=True,  # So the command can be stopped with all it started
+        start_new_session=True,  # Lets stop() reach everything the command starts
     )
     try:
         output, _ = process.communicate(timeout=60)
         result = f"Exit code {process.returncode}"
     except subprocess.TimeoutExpired:
-        os.killpg(process.pid, signal.SIGKILL)
+        stop(process)
         output, _ = process.communicate()
         result = "Stopped, because it was still running after 60 seconds"
     except KeyboardInterrupt:
-        os.killpg(process.pid, signal.SIGKILL)
+        stop(process)
         raise
 
     console.print(output, style="bright_black", markup=False, highlight=False)

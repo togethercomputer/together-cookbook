@@ -20,15 +20,16 @@ export function handleCall(twilio: WebSocket) {
 
   const send = (message: object) => twilio.send(JSON.stringify({ ...message, streamSid }));
 
-  /** Says each sentence as soon as it's ready, until the caller interrupts. */
-  async function say(sentences: (signal: AbortSignal) => AsyncIterable<string> | string[]) {
+  /** Greets the caller, or answers them, one sentence at a time until they interrupt. */
+  async function respond() {
     turn.abort();
     turn = new AbortController();
     const { signal } = turn;
+    const sentences = messages.length === 1 ? [GREETING] : reply(messages, signal);
     const message: Message = { role: "assistant", content: "" };
 
     try {
-      for await (const sentence of sentences(signal)) {
+      for await (const sentence of sentences) {
         const audio = await speak(sentence, signal);
         console.log(`Agent:  ${sentence}`);
         if (!message.content) messages.push(message);
@@ -53,9 +54,13 @@ export function handleCall(twilio: WebSocket) {
       console.log("        (interrupted)");
     },
     onTurnEnd(text) {
-      console.log(`Caller: ${text}`);
-      messages.push({ role: "user", content: text });
-      say((signal) => reply(messages, signal));
+      // The text is empty if the sound was only noise
+      if (text) {
+        console.log(`Caller: ${text}`);
+        messages.push({ role: "user", content: text });
+      }
+      // Answer, or start again if noise cut off an answer before the caller heard any of it
+      if (messages.at(-1)!.role !== "assistant") respond();
     },
   });
 
@@ -63,7 +68,7 @@ export function handleCall(twilio: WebSocket) {
     const message = JSON.parse(data.toString());
     if (message.event === "start") {
       streamSid = message.streamSid;
-      say(() => [GREETING]);
+      respond();
     } else if (message.event === "media") {
       transcriber.send(Buffer.from(message.media.payload, "base64"));
     } else if (message.event === "mark") {
