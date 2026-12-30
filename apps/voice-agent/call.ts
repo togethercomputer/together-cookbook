@@ -15,7 +15,7 @@ Your words are read aloud, so use one or two short sentences, with no lists or s
 export function handleCall(twilio: WebSocket) {
   const messages: Message[] = [{ role: "system", content: SYSTEM_PROMPT }];
   let streamSid = "";
-  let isSpeaking = false;
+  let isResponding = false; // from the start of an answer until the caller has heard it
   let turn = new AbortController();
 
   const send = (message: object) => twilio.send(JSON.stringify({ ...message, streamSid }));
@@ -24,6 +24,7 @@ export function handleCall(twilio: WebSocket) {
   async function respond() {
     turn.abort();
     turn = new AbortController();
+    isResponding = true;
     const { signal } = turn;
     const sentences = messages.length === 1 ? [GREETING] : reply(messages, signal);
     const message: Message = { role: "assistant", content: "" };
@@ -34,7 +35,6 @@ export function handleCall(twilio: WebSocket) {
         console.log(`Agent:  ${sentence}`);
         if (!message.content) messages.push(message);
         message.content += `${sentence} `;
-        isSpeaking = true;
         send({ event: "media", media: { payload: audio.toString("base64") } });
       }
       // Twilio sends this mark back when the caller has heard everything before it
@@ -46,21 +46,23 @@ export function handleCall(twilio: WebSocket) {
 
   const transcriber = transcribe({
     onSpeech() {
-      // The caller is talking, so drop any reply that's on its way, and listen
+      if (!isResponding) return;
+      // The caller is talking over the agent, so stop and listen
       turn.abort();
-      if (!isSpeaking) return;
       send({ event: "clear" });
-      isSpeaking = false;
+      isResponding = false;
       console.log("        (interrupted)");
     },
     onTurnEnd(text) {
-      // The text is empty if the sound was only noise
       if (text) {
         console.log(`Caller: ${text}`);
         messages.push({ role: "user", content: text });
+      } else {
+        // It was only noise. If it cut the agent off, say the same thing again.
+        if (!turn.signal.aborted) return;
+        if (messages.at(-1)!.role === "assistant") messages.pop();
       }
-      // Answer, or start again if noise cut off an answer before the caller heard any of it
-      if (messages.at(-1)!.role !== "assistant") respond();
+      respond();
     },
   });
 
@@ -72,7 +74,7 @@ export function handleCall(twilio: WebSocket) {
     } else if (message.event === "media") {
       transcriber.send(Buffer.from(message.media.payload, "base64"));
     } else if (message.event === "mark") {
-      isSpeaking = false;
+      isResponding = false;
     }
   });
 
