@@ -26,5 +26,8 @@
     "@types/react-dom": "^19",
     "tailwindcss": "4.3.3",
     "typescript": "^5"
+  },
+  "overrides": {
+    "postcss-selector-parser": "6.1.6"
   }
 }
