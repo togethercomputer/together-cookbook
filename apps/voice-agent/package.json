@@ -1,0 +1,17 @@
+{
+  "name": "voice-agent",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A phone voice agent that books restaurant tables, built with Together AI and Twilio",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "node --watch --env-file=.env server.ts",
+    "test-call": "node --env-file=.env test-call.ts"
+  },
+  "dependencies": {
+    "ws": "^8.23.4"
+  }
+}

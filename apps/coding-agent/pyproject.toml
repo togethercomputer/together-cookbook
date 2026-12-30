@@ -1,0 +1,10 @@
+[project]
+name = "coding-agent"
+version = "0.1.0"
+description = "A coding agent that reads code, edits files, and runs commands with your approval"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "rich>=14.3.4",
+    "together>=3.7.0",
+]

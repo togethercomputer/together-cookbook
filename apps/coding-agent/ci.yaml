@@ -1,0 +1,10 @@
+# CI manifest (DX-1042): entrypoints for this demo folder.
+# See .ci/run_examples.py for the schema.
+entrypoints:
+  - path: agent.py
+    kind: script
+    tier: weekly
+    reason: Installs the locked packages and imports the agent. The agent itself is interactive, so CI doesn't run it.
+    command: >-
+      python -m pip install -q uv &&
+      uv run --locked python -c "import agent"
