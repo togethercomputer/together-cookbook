@@ -6,7 +6,7 @@ A Next.js app that turns a PDF resume into a personal website with Kimi K3.1 Pro
 
 ## Requirements
 
-- [Node.js](https://nodejs.org/en/download) 20.9 or later.
+- [Node.js](https://nodejs.org/en/download) 24 or later. The package that reads the PDF doesn't support earlier versions.
 - A [Together AI API key](https://docs.together.ai/docs/administration/api-keys).
 
 ## Run the app

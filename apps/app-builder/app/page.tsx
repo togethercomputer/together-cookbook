@@ -108,7 +108,11 @@ export default function AppBuilder() {
         <header className="flex items-center justify-between">
           <h1 className="font-medium">App builder</h1>
           <button
-            onClick={() => setMessages([])}
+            onClick={() => {
+              setMessages([]);
+              setInput("");
+              setError("");
+            }}
             disabled={isBuilding}
             className="rounded-full border border-foreground/15 px-3 py-1 text-sm hover:bg-foreground/5 disabled:opacity-30"
           >

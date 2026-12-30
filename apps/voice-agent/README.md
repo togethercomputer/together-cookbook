@@ -6,7 +6,7 @@ A voice agent in TypeScript that answers the phone, books a restaurant table, an
 
 - [Node.js](https://nodejs.org/en/download) 24 or later, which runs TypeScript files directly.
 - A [Together AI API key](https://docs.together.ai/docs/administration/api-keys).
-- To take real calls, a [Twilio phone number](https://www.twilio.com/docs/phone-numbers) and an [ngrok account](https://dashboard.ngrok.com/signup). You can test the agent without them.
+- To take real calls, a [Twilio phone number](https://www.twilio.com/docs/phone-numbers) on an [upgraded account](https://www.twilio.com/docs/usage/trials#upgrade-your-account) and an [ngrok account](https://dashboard.ngrok.com/signup). You can test the agent without them.
 
 ## Run the agent
 
