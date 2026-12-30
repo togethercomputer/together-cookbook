@@ -5,82 +5,480 @@
     "demos": [
       {
         "augmented": true,
-        "claim": "This director is known for his work on Miss Potter. The Academy of Motion Picture Arts and Sciences presents the award in which he was nominated for his work in \"Babe\".",
-        "trajectory": "[[ ## thought_0 ## ]]\nTo verify the claim, we need to find the director known for his work on Miss Potter and check if he was nominated for an award by the Academy of Motion Picture Arts and Sciences for his work in \"Babe\". We can start by searching for the director of Miss Potter on Wikipedia.\n\n[[ ## tool_name_0 ## ]]\nsearch_wikipedia\n\n[[ ## tool_args_0 ## ]]\n{\"query\": \"Miss Potter director\"}\n\n[[ ## observation_0 ## ]]\n[1] \u00abMiss Potter | Miss Potter is a 2006 Anglo-American biographical fiction family drama film directed by Chris Noonan. It is a biographical film of children's author and illustrator Beatrix Potter, and combines stories from her own life with animated sequences featuring characters from her stories, such as Peter Rabbit. Scripted by Richard Maltby, Jr., the director of the Tony-winning Broadway revue, \"Fosse\", the film stars Ren\u00e9e Zellweger in the title role; Ewan McGregor as her publisher and fianc\u00e9, Norman Warne; and Lloyd Owen as solicitor William Heelis. Emily Watson stars as Warne's sister, Millie. Lucy Boynton also stars as the young Beatrix Potter. It was filmed in St. Peter's Square Hammersmith, Cecil Court, Osterley Park, Covent Garden, the Isle of Man, Scotland and the Lake District. \"Miss Potter\" was released on 29 December 2006 so that the film could compete for the 2007 Academy Awards. The film was intended to be released generally on 12 January 2007, but Variety.com reported that the Weinstein Company had decided to push a wider release date until after the Academy Awards on 25 February 2007. The date seemed to fluctuate a number of times, but the Weinstein Company website ultimately listed its release date as 9 March. The film received generally positive reviews and earned Zellweger her sixth Golden Globe nomination.\u00bb\n[2] \u00abSally Potter | Charlotte Sally Potter, OBE (born 19 September 1949) is an English film director and screenwriter.\u00bb\n[3] \u00abThe Story of Miss Moppet | The Story of Miss Moppet is a tale about teasing, featuring a kitten and a mouse, that was written and illustrated by Beatrix Potter. It was published by Frederick Warne & Co for the 1906 Christmas season. Potter was born in London in 1866, and between 1902 and 1905 published a series of small format children's books with Warne. In 1906, she experimented with an atypical panorama design for \"Miss Moppet\", which booksellers disliked; the story was reprinted in 1916 in small book format.\u00bb\n[4] \u00abH. C. Potter | Henry Codman Potter (sometimes II or Jr; November 13, 1904 \u2013 August 31, 1977) was an American theatrical producer and director and film director.\u00bb\n[5] \u00abJulia Galloway | Julia Galloway is a potter who creates utilitarian work, and is a professor and Director of the School of Art at the University of Montana-Missoula.\u00bb\n[6] \u00abOther retrieved pages have titles: `Melissa Potter`, `Madeleine Potter`, `Gerald Potterton`, `Fiona Weir`, `The Tales of Beatrix Potter`, `Bill Hays (director)`, `Chanida Phaengdara Potter`, `The Potters (film)`, `Bonnie Wright`, `Pottersville (film)`, `Miss Granny`, `Chris Columbus (filmmaker)`, `Homan Potterton`, `At the Potter's Wheel`, `Jacinta John`, `Potter's Clay`, `William C. Potter`, `B\u00e4rbel Wartenberg-Potter`, `Private Potter`, `Stephen Woolfenden`, `Fiona Shaw`, `Primrose Potter`, `The Party (2017 film)`, `The Girl in the Caf\u00e9`, `Tracy Potter`.\u00bb\n\n[[ ## thought_1 ## ]]\nThe search results indicate that the director of the film \"Miss Potter\" is Chris Noonan. Now, we need to check if Chris Noonan was nominated for an award by the Academy of Motion Picture Arts and Sciences for his work in \"Babe\".\n\n[[ ## tool_name_1 ## ]]\nsearch_wikipedia\n\n[[ ## tool_args_1 ## ]]\n{\"query\": \"Chris Noonan Babe nomination\"}\n\n[[ ## observation_1 ## ]]\n[1] \u00abChris Noonan | Chris Noonan (born 14 November 1952) is a Sydney-based Australian filmmaker and actor best known for the family film \"Babe\" (1995), for which he was nominated for both the Academy Award for Best Director and Academy Award for Best Adapted Screenplay.\u00bb\n[2] \u00abBabe (film) | Babe is a 1995 Australian-American comedy-drama film directed by Chris Noonan, produced by George Miller, and written by both. It is an adaptation of Dick King-Smith's 1983 novel \"The Sheep-Pig\", also known as \"Babe: The Gallant Pig\" in the US, which tells the story of a pig who wants to be a sheepdog. The main animal characters are played by a combination of real and animatronic pigs and Border Collies.\u00bb\n[3] \u00abChris Noonan (ice hockey) | Chris Noonan (born September 22, 1988) is an American ice hockey goaltender.\u00bb\n[4] \u00abChris Noonan (disambiguation) | Chris Noonan (born 1952) is an Australian filmmaker.\u00bb\n[5] \u00abChris Noonan (academic) | Chris Noonan is a New Zealand legal academic in trade, competition and company law at the University of Auckland. He was appointed the first Chief Trade Adviser to the Pacific Islands Forum in 2009, and resigned from that position on September 2011 and was succeeded by Edwini Kessie, a legal practitioner. He has a PhD and LLB from the University of Auckland.\u00bb\n[6] \u00abOther retrieved pages have titles: `Michael Noonan (filmmaker)`, `Michael O'Keefe`, `The Wife (1995 film)`, `Miss Potter`, `Sin\u00e9ad Noonan`, `Wade Noonan`, `Nick Noonan`, `Read my lips: no new taxes`, `Songs of the Latin Skies`, `Vietnam (miniseries)`, `Daniel Noonan`, `Karl Noonan`, `Danny Noonan (American football)`, `Thomas P. Noonan Jr.`, `Michael Noonan`, `Nathan Gamble`, `Danny Noonan (Australian footballer)`, `Brian Noonan`, `Edward C. Noonan`, `Rick Noonan`, `Tom Noonan`, `I Told You So (Karmin song)`, `Pat Noonan`, `Jay Friedkin`, `Chris Joseph (writer\/artist)`.\u00bb\n\n[[ ## thought_2 ## ]]\nWe have found that Chris Noonan was the director of \"Miss Potter\" and was nominated for an award by the Academy of Motion Picture Arts and Sciences for his work in \"Babe\". To verify the claim, we need to confirm that the award nomination was for the film \"Babe\". We can do this by looking up the Wikipedia page for Chris Noonan and checking the awards and nominations section.\n\n[[ ## tool_name_2 ## ]]\nlookup_wikipedia\n\n[[ ## tool_args_2 ## ]]\n{\"title\": \"Chris Noonan\"}\n\n[[ ## observation_2 ## ]]\nChris Noonan (born 14 November 1952) is a Sydney-based Australian filmmaker and actor best known for the family film \"Babe\" (1995), for which he was nominated for both the Academy Award for Best Director and Academy Award for Best Adapted Screenplay.",
-        "next_thought": "We have verified the claim by finding the director of \"Miss Potter\" and checking if he was nominated for an award by the Academy of Motion Picture Arts and Sciences for his work in \"Babe\". The director, Chris Noonan, was indeed nominated for the Academy Award for Best Director and Academy Award for Best Adapted Screenplay for the film \"Babe\". We can now conclude that the claim is true.",
-        "next_tool_name": "finish",
-        "next_tool_args": {
-          "titles": [
-            "Chris Noonan",
-            "Babe (film)",
-            "Miss Potter"
+        "history": {
+          "messages": [
+            {
+              "claim": "The father of Zak Ové and A. Edward Sutherland are not both photographers.",
+              "turn_budget": "Turn 1 of 8 (7 more after this one).",
+              "next_thought": "The claim: \"The father of Zak Ové and A. Edward Sutherland are not both photographers.\" Need find Wikipedia titles relevant. Need verify. Need use tools. Need identify father of Zak Ové (likely Horace Ové, photographer/filmmaker) and A. Edward Sutherland (film director, not photographer? Edward Sutherland was actor/director; maybe not photographer). Claim says father of Zak Ové and A. Edward Sutherland are not both photographers. Means at least one isn't photographer. Need titles: Zak Ové, Horace Ové, A. Edward Sutherland. Search to confirm. We can call search for each. Need maybe lookup pages. Start search Wikipedia for Zak Ové and A Edward Sutherland.",
+              "tool_calls": {
+                "tool_calls": [
+                  {
+                    "id": "call_0_0",
+                    "name": "search_wikipedia",
+                    "args": {
+                      "query": "Zak Ové father photographer"
+                    }
+                  },
+                  {
+                    "id": "call_0_1",
+                    "name": "search_wikipedia",
+                    "args": {
+                      "query": "A. Edward Sutherland photographer"
+                    }
+                  },
+                  {
+                    "id": "call_0_2",
+                    "name": "search_wikipedia",
+                    "args": {
+                      "query": "Horace Ové photographer"
+                    }
+                  }
+                ],
+                "tool_call_results": {
+                  "tool_call_results": [
+                    {
+                      "call_id": "call_0_0",
+                      "name": "search_wikipedia",
+                      "value": [
+                        "Zak Ové | Zak Ové (born 1966) is a British visual artist who works between sculpture, film and photography, living in London, UK, and Trinidad. His themes reflect \"his documentation of and anthropological interest in diasporic and African history, specifically that which is explored through Trinidadian carnival.\" In work that is \"filtered through his own personal and cultural upbringing, with a black Trinidadian father and white Irish mother\", he has exhibited widely in Europe, the United States and Africa, participating in international museum shows in London, Dakar, Paris, Dubai, Prague, Berlin, Johannesburg, Bamako and New York City. His father is the filmmaker Horace Ové and his sister is the actress Indra Ové.",
+                        "Horace Ové | Horace Ové, CBE (born 1939), is a British filmmaker, photographer, painter and writer, one of the leading black independent film-makers to emerge in Britain since the post-war period. Ové holds the \"Guinness World Record\" for being the first black British film-maker to direct a feature-length film, \"Pressure\" (1975). In its retrospective history, \"100 Years of Cinema\", the British Film Institute (BFI) declared: \"Horace Ové is undoubtedly a pioneer in Black British history and his work provides a perspective on the Black experience in Britain.\"",
+                        "Indra Ové | Indra Ové (born 1968) is a British movie and stage actress.",
+                        "Zak Noyle | Zakary Noyle (June 26, 1985) is a professional surf and wave photographer living on the island of Oahu in Hawaii, best known for his large wave photographs.",
+                        "Zak Ebrahim | Zak Ebrahim (born Abdulaziz El Sayyid Nosair Pittsburgh, Pennsylvania, United States, March 24, 1983) is a peace campaigner and author. He is the son of El Sayyid Nosair. In 1990, when Ebrahim was 7, his father assassinated Meir Kahane, founder of the Jewish Defense League and a militant Orthodox rabbi. Nosair was subsequently convicted of involvement in the New York City landmark bomb plot.",
+                        "Other retrieved pages have titles: `Zak Baney`, `Eugeniusz Zak`, `Qorao‘zak District`, `Zak Zodiac`, `Qorao‘zak`, `Gershon Zak`, `Zak Smith`, `Zak the Baker`, `Evgeny Mogilevsky`, `Frankie Zak`, `Zak Tales`, `Zak transform`, `John C. Zak`, `Playing Away`, `Zak's Lunch`, `Mendel Zaks`, `Edouard Kutter (1934)`, `Zak Abel`, `Leocadia I. Zak`, `Zak Santiago`, `Zik Zak Filmworks`, `Zak Ibsen`, `Zak Silver`, `Peter Zak`, `Zak Ramsey`."
+                      ],
+                      "is_error": false
+                    },
+                    {
+                      "call_id": "call_0_1",
+                      "name": "search_wikipedia",
+                      "value": [
+                        "Henry Sutherland Edwards | Henry Sutherland Edwards (1828–1906) was a British journalist.",
+                        "Jean Sutherland | Jean Sutherland was a writer, performer and photographer, who lived for most of her life in the village of Newburgh, in Fife, Scotland.",
+                        "A. Edward Sutherland | Albert Edward Sutherland (January 5, 1895 – December 31, 1973) was a film director and actor. Born in London, he was from a theatrical family. His father, Al Sutherland, was a theatre manager and producer and his mother, Julie Ring, was a vaudeville performer. He was a nephew of both Blanche Ring and Thomas Meighan, who was married to Frances Ring, another of his mother's sisters.",
+                        "James Miller Sutherland | James Miller Sutherland (June 30, 1853 – 1921) was a lawyer and political figure in Prince Edward Island, Canada. He represented 1st Queens in the Legislative Assembly of Prince Edward Island from 1887 to 1891 as a Liberal member.",
+                        "Coming Through | Coming Through (1925) is a silent film directed by A. Edward Sutherland starring Thomas Meighan and Lila Lee. The film was Sutherland's directorial debut and is now considered a lost film.",
+                        "Other retrieved pages have titles: `Sandy Edwards`, `William Sutherland Maxwell`, `We're in the Navy Now`, `Edward Anthony (photographer)`, `Gary Edwards (photographer)`, `Edward Jackson (photographer)`, `List of photographs by Edward Weston`, `Ben Charles Edwards`, `Edward Colver`, `Edward Livingston Wilson`, `David Edwards (judge)`, `Wilson's Photographic Magazine`, `It's the Old Army Game`, `Evelyn Edwards`, `Sing Your Worries Away`, `Arthur Edwards (photographer)`, `Edward Aninaru`, `George Edward Anderson`, `Mississippi (film)`, `Nine Lives Are Not Enough`, `Steel Against the Sky`, `Oxford University Exploration Club`, `Edward Burtynsky`, `Patrick Sutherland`, `Naval Aviation Photographic Unit`."
+                      ],
+                      "is_error": false
+                    },
+                    {
+                      "call_id": "call_0_2",
+                      "name": "search_wikipedia",
+                      "value": [
+                        "Horace Ové | Horace Ové, CBE (born 1939), is a British filmmaker, photographer, painter and writer, one of the leading black independent film-makers to emerge in Britain since the post-war period. Ové holds the \"Guinness World Record\" for being the first black British film-maker to direct a feature-length film, \"Pressure\" (1975). In its retrospective history, \"100 Years of Cinema\", the British Film Institute (BFI) declared: \"Horace Ové is undoubtedly a pioneer in Black British history and his work provides a perspective on the Black experience in Britain.\"",
+                        "Zak Ové | Zak Ové (born 1966) is a British visual artist who works between sculpture, film and photography, living in London, UK, and Trinidad. His themes reflect \"his documentation of and anthropological interest in diasporic and African history, specifically that which is explored through Trinidadian carnival.\" In work that is \"filtered through his own personal and cultural upbringing, with a black Trinidadian father and white Irish mother\", he has exhibited widely in Europe, the United States and Africa, participating in international museum shows in London, Dakar, Paris, Dubai, Prague, Berlin, Johannesburg, Bamako and New York City. His father is the filmmaker Horace Ové and his sister is the actress Indra Ové.",
+                        "Playing Away | Playing Away is a 1987 TV comedy film directed by Horace Ové, from a screenplay by Caryl Phillips. In the story, an English cricket team, fictitiously named \"Sneddington\" (based in Lavenham, Suffolk), invites a team of West Indian heritage based in Brixton (South London) to play a charity game in support of their \"Third World Week.\" According to Screenonline, \"The gentle comedy of manners and unexpected reversal of white and black stereotypes in \"Playing Away\" contrasts sharply with the stylistic experimentation and the militant denunciations of racial prejudice in director Horace Ové's earlier feature, \"Pressure\" (1975).\" \"New York Times\" reviewer Vincent Canby called it \"witty and wise without being seriously disturbing for a minute\".",
+                        "Pressure (film) | Pressure is a 1976 British drama film and the first feature-length fiction film directed by a Black film-maker in Britain. Directed by Horace Ové, and co-written by him with Samuel Selvon, \"Pressure\" is a powerful portrait of inter-generational tensions between first- and second-generation West Indian migrants in London's Notting Hill area. According to Julia Toppin,",
+                        "Horace Roye | Horace Roye (born Horace Roye-Narbeth, 4 March 1906 - 11 June 2002) was a photographer. Roye's photograph \"Tomorrow's Crucifixion,\" depicting a nude model wearing a gas mask while pinned to a crucifix caused controversy when published in the \"North London Recorder\" in August 1938, but is now a noted photograph of its time. As a photographer of nudes, he successfully contested the obscenity laws of his day.",
+                        "Other retrieved pages have titles: `The Orchid House (TV serial)`, `Indra Ové`, `Burning an Illusion`, `Horace Nicholls`, `Horace Poolaw`, `Horace Bristol`, `Chris Steele-Perkins`, `Horace Greasley`, `Van Gybland-Oosterhoff Collection`, `Horace series`, `Aristius Fuscus`, `Horace (crater)`, `Horace Pitt-Rivers, 6th Baron Rivers`, `Horace Mann Elementary School`, `Horace Horsecollar`, `Mount Haynes`, `Love and Peace: A Tribute to Horace Silver`, `Horace Gould`, `Horace Panter`, `Horace Millichamp Moore-Jones`, `Song for My Father (album)`, `Horace Baker Log Cabin`, `Shirley Scott Plays Horace Silver`, `Horace-Scope`, `Horace Pitt-Rivers, 3rd Baron Rivers`."
+                      ],
+                      "is_error": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "turn_budget": "Turn 2 of 8 (6 more after this one).",
+              "next_thought": "The claim: \"The father of Zak Ové and A. Edward Sutherland are not both photographers.\" Need verify. We have snippets: Zak Ové father Horace Ové, described filmmaker, photographer, painter and writer. A. Edward Sutherland was film director and actor, not photographer (father Al Sutherland theatre manager/producer). Claim says father of Zak (Horace, photographer) and A. Edward Sutherland are not both photographers. Since A. Edward Sutherland is not photographer, not both are photographers true. Need titles relevant: Zak Ové, Horace Ové, A. Edward Sutherland. Maybe Al Sutherland? But claim mentions A. Edward Sutherland himself, not father. Wording ambiguous: \"The father of Zak Ové and A. Edward Sutherland are not both photographers\" means two people: father of Zak Ové (Horace Ové) and A. Edward Sutherland. Need submit titles. We have enough. Need call submit with titles. Ensure exact titles: \"Zak Ové\", \"Horace Ové\", \"A. Edward Sutherland\". Could include only relevant to verifying occupations. Submit.",
+              "tool_calls": {
+                "tool_calls": [
+                  {
+                    "id": "call_1_0",
+                    "name": "submit",
+                    "args": {
+                      "titles": [
+                        "Zak Ové",
+                        "Horace Ové",
+                        "A. Edward Sutherland"
+                      ]
+                    }
+                  }
+                ],
+                "tool_call_results": {
+                  "tool_call_results": [
+                    {
+                      "call_id": "call_1_0",
+                      "name": "submit",
+                      "value": {
+                        "titles": [
+                          "Zak Ové",
+                          "Horace Ové",
+                          "A. Edward Sutherland"
+                        ]
+                      },
+                      "is_error": false
+                    }
+                  ]
+                }
+              },
+              "titles": [
+                "Zak Ové",
+                "Horace Ové",
+                "A. Edward Sutherland"
+              ]
+            }
           ]
-        }
+        },
+        "tools": [
+          "search_wikipedia, whose description is <desc>Returns top-5 results and then the titles of the top-5 to top-30 results.</desc>. It takes arguments {'query': {'type': 'string'}}.",
+          "lookup_wikipedia, whose description is <desc>Returns the text of the Wikipedia page, if it exists.</desc>. It takes arguments {'title': {'type': 'string'}}.",
+          "submit, whose description is <desc>Submit the final outputs for the task.</desc>. It takes arguments {'titles': {'items': {'type': 'string'}, 'type': 'array', 'description': '${titles}'}}."
+        ],
+        "claim": "The father of Zak Ové and A. Edward Sutherland are not both photographers.",
+        "turn_budget": "Turn 1 of 8 (7 more after this one).",
+        "tool_calls": {
+          "tool_calls": [
+            {
+              "id": null,
+              "name": "search_wikipedia",
+              "args": {
+                "query": "Zak Ové father photographer"
+              }
+            },
+            {
+              "id": null,
+              "name": "search_wikipedia",
+              "args": {
+                "query": "A. Edward Sutherland photographer"
+              }
+            },
+            {
+              "id": null,
+              "name": "search_wikipedia",
+              "args": {
+                "query": "Horace Ové photographer"
+              }
+            }
+          ]
+        },
+        "next_thought": "The claim: \"The father of Zak Ové and A. Edward Sutherland are not both photographers.\" Need find Wikipedia titles relevant. Need verify. Need use tools. Need identify father of Zak Ové (likely Horace Ové, photographer/filmmaker) and A. Edward Sutherland (film director, not photographer? Edward Sutherland was actor/director; maybe not photographer). Claim says father of Zak Ové and A. Edward Sutherland are not both photographers. Means at least one isn't photographer. Need titles: Zak Ové, Horace Ové, A. Edward Sutherland. Search to confirm. We can call search for each. Need maybe lookup pages. Start search Wikipedia for Zak Ové and A Edward Sutherland."
+      },
+      {
+        "augmented": true,
+        "history": {
+          "messages": [
+            {
+              "claim": "The type of area Wiliwili are typically found in have a dominant tree species of Acacia koa. They are of the pea family.",
+              "turn_budget": "Turn 1 of 8 (7 more after this one).",
+              "next_thought": "The user wants me to find Wikipedia titles relevant to verifying the claim about Wiliwili. Let me search for Wiliwili first.",
+              "tool_calls": {
+                "tool_calls": [
+                  {
+                    "id": "call_0_0",
+                    "name": "search_wikipedia",
+                    "args": {
+                      "query": "Wiliwili"
+                    }
+                  }
+                ],
+                "tool_call_results": {
+                  "tool_call_results": [
+                    {
+                      "call_id": "call_0_0",
+                      "name": "search_wikipedia",
+                      "value": [
+                        "Wiliwili | Wiliwili, with the scientific name Erythrina sandwicensis, is a species of flowering tree in the pea family, Fabaceae that is endemic to the Hawaiian Islands. It is the only species of \"Erythrina\" that naturally occurs there. It is typically found in Hawaiian tropical dry forests on leeward island slopes up to an elevation of 600 m .",
+                        "Drought deciduous | Drought deciduous plants are those that drop their leaves during the dry season or periods of drought. Examples include plants of the California coastal sage scrub community, and the leeward Hawaiian dry forest tree, the wiliwili (\"Erythrina sandwicensis\"). This may be contrasted to deciduous plants that drop their leaves during cold periods, or evergreen plants that have green leaves year-round.",
+                        "Nothocestrum breviflorum | Nothocestrum breviflorum, commonly known as smallflower ʻ aiea, is a species of tree in the nightshade family, Solanaceae, that is endemic to the island of Hawaiʻ i. It inhabits dry and mixed mesic forests at elevations of 180 - . These forests are dominated by ʻ ōhiʻ a lehua (\"Metrosideros polymorpha\") and koa (\"Acacia koa\") or lama (\"Diospyros sandwicensis\"), while plants associated with smallflower ʻ aiea include wiliwili (\"Erythrina sandwicensis\") and uhiuhi (\"Caesalpinia kavaiensis\"). \"N. breviflorum\" reaches a height of 10 - . It is threatened by habitat loss. It is federally listed as an endangered species of the United States. There are fewer than 50 individuals remaining.",
+                        "Kokia drynarioides | Kokia drynarioides, commonly known as Hawaiian tree cotton, is a species of flowering plant in the mallow family, Malvaceae, that is endemic to the Big Island of Hawaii. It inhabits dry forests at elevations of 455 - . Associated plants include ʻ āheahea (\"Chenopodium oahuense\"), ʻ aʻ aliʻ i (\"Dodonaea viscosa\"), hala pepe (\"Pleomele hawaiiensis\"), wiliwili (\"Erythrina sandwicensis\"), uhiuhi (\"Caesalpinia kavaiensis\"), kōlea (\"Myrsine lanaiensis\"), ʻ aiea (\"Nothocestrum latifolium\"), kuluʻ ī (\"Nototrichium sandwicense\"), ʻ ālaʻ a (\"Pouteria sandwicensis\"), ʻ ohe kukuluāeʻ o (\"Reynoldsia sandwicensis\"), māmane (\"Sophora chrysophylla\"), and maua (\"Xylosma hawaiiense\" var. \"hillebrandii\"). It is threatened by habitat loss and competition with invasive species, such as Fountain Grass (\"Pennisetum setaceum\").",
+                        "Hawaiian tropical dry forests | The Hawaiian tropical dry forests are a tropical dry broadleaf forest ecoregion in the Hawaiian Islands. They cover an area of 6600 km2 on the leeward side of the main islands and the summits of Niʻ ihau and Kahoʻ olawe. These forests are either seasonal or sclerophyllous. Annual rainfall is less than 127 cm and may be as low as 25 cm ; the rainy season lasts from November to March. Dominant tree species include koa (\"Acacia koa\"), koaiʻ a (\"A. koaia\"), ʻ akoko (\"Euphorbia\" spp.), ʻ ōhiʻ a lehua (\"Metrosideros polymorpha\"), lonomea (\"Sapindus oahuensis\"), māmane (\"Sophora chrysophylla\"), loulu (\"Pritchardia\" spp.), lama (\"Diospyros sandwicensis\"), olopua (\"Nestegis sandwicensis\"), wiliwili (\"Erythrina sandwicensis\"), and ʻ iliahi (\"Santalum\" spp.). Endemic plant species in the dry forests include hau heleʻ ula (\"Kokia cookei\"), uhiuhi (\"Caesalpinia kavaiensis\"), and \"Gouania\" spp. The palila (\"Loxioides bailleui\"), a Hawaiian honeycreeper, is restricted to this type of habitat.",
+                        "Other retrieved pages have titles: `Amity Township`, `2012 Grand Prix of Baltimore`, `Barbugeh`, `Hofireh`, `Damgheh-ye Bozorg`, `Mwanza, Malawi`, `Golf at the 1994 Asian Games`, `A’ershan Formation`, `Redemption Road`, `Grant Turner (swimmer)`, `Inter-National League`, `The Church of Jesus Christ of Latter-day Saints in England`, `Hayaviyeh`, `Hofireh-ye Hajji Barbeyn`, `Khersheh`, `Koreyt-e Borumi`, `South Carolina Highway 265`, `IBM Austin Research Laboratory`, `New Era Windows`, `Ewa Synowska`, `A’ergong Formation`, `Gardner, Louisiana`, `A’ermantie Formation`, `Daishi Nobuyuki`, `Discourse, Figure`."
+                      ],
+                      "is_error": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "turn_budget": "Turn 2 of 8 (6 more after this one).",
+              "next_thought": "We need answer with tool_calls only. Need produce final titles likely from search results. Claim: \"The type of area Wiliwili are typically found in have a dominant tree species of Acacia koa. They are of the pea family.\" Need find all Wikipedia titles relevant to verifying/refuting. Search already gave relevant snippets: Wiliwili page says Erythrina sandwicensis, pea family Fabaceae, typically found in Hawaiian tropical dry forests. Hawaiian tropical dry forests page says dominant tree species include koa Acacia koa and wiliwili among others. Need perhaps lookup pages to verify exact. We have enough snippets but final should include titles. Need maybe submit titles: Wiliwili, Hawaiian tropical dry forests, Acacia koa? Since claim mentions Acacia koa dominant tree species and pea family. Relevant titles to verify: Wiliwili; Hawaiian tropical dry forests; Acacia koa; Fabaceae maybe. But objective find all Wikipedia titles relevant. We can submit now with titles from search. Need ensure submit tool args titles array. Since final answer ready call submit. Do that. Include only relevant titles, maybe \"Wiliwili\", \"Hawaiian tropical dry forests\", \"Acacia koa\", \"Fabaceae\". But Fabaceae page not retrieved; claim says pea family, Wiliwili page confirms Fabaceae. Acacia koa page could confirm dominant species? Hawaiian tropical dry forests confirms dominant tree species include koa (Acacia koa). The type of area is Hawaiian tropical dry forests. Titles: Wiliwili, Hawaiian tropical dry forests, Acacia koa. Maybe include Erythrina sandwicensis redirect? Search title Wiliwili sufficient. Submit.",
+              "tool_calls": {
+                "tool_calls": [
+                  {
+                    "id": "call_1_0",
+                    "name": "submit",
+                    "args": {
+                      "titles": [
+                        "Wiliwili",
+                        "Hawaiian tropical dry forests",
+                        "Acacia koa"
+                      ]
+                    }
+                  }
+                ],
+                "tool_call_results": {
+                  "tool_call_results": [
+                    {
+                      "call_id": "call_1_0",
+                      "name": "submit",
+                      "value": {
+                        "titles": [
+                          "Wiliwili",
+                          "Hawaiian tropical dry forests",
+                          "Acacia koa"
+                        ]
+                      },
+                      "is_error": false
+                    }
+                  ]
+                }
+              },
+              "titles": [
+                "Wiliwili",
+                "Hawaiian tropical dry forests",
+                "Acacia koa"
+              ]
+            }
+          ]
+        },
+        "tools": [
+          "search_wikipedia, whose description is <desc>Returns top-5 results and then the titles of the top-5 to top-30 results.</desc>. It takes arguments {'query': {'type': 'string'}}.",
+          "lookup_wikipedia, whose description is <desc>Returns the text of the Wikipedia page, if it exists.</desc>. It takes arguments {'title': {'type': 'string'}}.",
+          "submit, whose description is <desc>Submit the final outputs for the task.</desc>. It takes arguments {'titles': {'items': {'type': 'string'}, 'type': 'array', 'description': '${titles}'}}."
+        ],
+        "claim": "The type of area Wiliwili are typically found in have a dominant tree species of Acacia koa. They are of the pea family.",
+        "turn_budget": "Turn 1 of 8 (7 more after this one).",
+        "tool_calls": {
+          "tool_calls": [
+            {
+              "id": null,
+              "name": "search_wikipedia",
+              "args": {
+                "query": "Wiliwili"
+              }
+            }
+          ]
+        },
+        "next_thought": "The user wants me to find Wikipedia titles relevant to verifying the claim about Wiliwili. Let me search for Wiliwili first."
+      },
+      {
+        "augmented": true,
+        "history": {
+          "messages": [
+            {
+              "claim": "Candi Kubeck was the captain of a plane. That plane was operated by the Swiss company headquartered in Clayton County, Georgia.",
+              "turn_budget": "Turn 1 of 8 (7 more after this one).",
+              "next_thought": "The user wants me to find Wikipedia titles relevant to verifying the claim. Let me analyze the claim:\n\n\"Candi Kubeck was the captain of a plane. That plane was operated by the Swiss company headquartered in Clayton County, Georgia.\"\n\nKey elements:\n1. Candi Kubeck - captain of a plane\n2. The plane was operated by a Swiss company headquartered in Clayton County, Georgia\n\nCandi Kubeck was the captain of ValuJet Flight 592. ValuJet was headquartered in Clayton County, Georgia. But the claim says \"Swiss company\" - that seems off. Let me search for information.\n\nLet me search for Candi Kubeck and the related topics.",
+              "tool_calls": {
+                "tool_calls": [
+                  {
+                    "id": "call_0_0",
+                    "name": "search_wikipedia",
+                    "args": {
+                      "query": "Candi Kubeck captain plane"
+                    }
+                  },
+                  {
+                    "id": "call_0_1",
+                    "name": "search_wikipedia",
+                    "args": {
+                      "query": "Swiss company headquartered Clayton County Georgia airline"
+                    }
+                  }
+                ],
+                "tool_call_results": {
+                  "tool_call_results": [
+                    {
+                      "call_id": "call_0_0",
+                      "name": "search_wikipedia",
+                      "value": [
+                        "Candi Kubeck | Candalyn \"Candi\" Kubeck (née Chamberlain, May 10, 1961May 11, 1996) was an American commercial airline pilot and the captain of ValuJet Flight 592. This flight crashed in the Everglades on May 11, 1996, after oxygen generators illegally placed in a cargo hold started and maintained a fire that disrupted aircraft functionality and flooded the cabin and cockpit with smoke. The crash made Kubeck the first female captain to die in a commercial airline crash.",
+                        "Kubeck | Kubeck or Kübeck is the surname of the following people:",
+                        "John Candy | John Franklin Candy (October 31, 1950 – March 4, 1994) was a Canadian actor and comedian known mainly for his work in Hollywood films. Candy rose to fame as a member of the Toronto branch of the Second City and its related \"Second City Television\" series, and through his appearances in such comedy films as \"Stripes\", \"Splash\", \"Cool Runnings\", \"Summer Rental\", \"The Great Outdoors\", \"Spaceballs\", and \"Uncle Buck\", as well as more dramatic roles in \"Only the Lonely\" and \"JFK\". One of his most renowned onscreen performances was as Del Griffith, the loquacious, on-the-move shower-curtain ring salesman in the John Hughes comedy \"Planes, Trains and Automobiles\".",
+                        "François de Candie | François de Candia was a Savoyard nobleman, Vidame of Geneva and Captain of the castle on the island of the Rhône in 1377.",
+                        "Flying imams incident | On November 20, 2006, 6:30pm, six Muslim imams were removed from US Airways Flight 300 to Phoenix, Arizona, at Minneapolis-Saint Paul International Airport, because several passengers and crew members became alarmed by what they felt was suspicious behavior. The airline has stated that the captain delayed takeoff and called airport security workers to ask the imams to leave the plane; the men refused, and that the captain then called police. The plane left without the imams on board about three hours later. The imams were arrested, questioned, and then released.",
+                        "Other retrieved pages have titles: `Scheimpflug principle`, `Candy making`, `Ryan Lederer`, `Candy pumpkin`, `Hard candy`, `Hammond's Candies`, `Hebert Candy Mansion`, `Sugar candy`, `Japan Airlines Flight 2`, `Sabena Flight 571`, `Bobs Candies`, `Candy Buttons`, `Reed's Candy`, `Heide Candy Company`, `Brach's`, `Candy Candy`, `Tyrone, Pennsylvania`, `Lemonhead (candy)`, `Mootz Candies`, `Carleton Main Clement`, `Candy cigarette`, `Astro pop (cocktail)`, `Esther Price Candies`, `Candy Store (album)`, `Michel Bacos`."
+                      ],
+                      "is_error": false
+                    },
+                    {
+                      "call_id": "call_0_1",
+                      "name": "search_wikipedia",
+                      "value": [
+                        "ValuJet Airlines | ValuJet Airlines was an American low-cost carrier, headquartered in unincorporated Clayton County, Georgia, that operated regularly scheduled domestic and international flights in the Eastern United States and Canada during the 1990s. The company was founded in 1992 and was known for its sometimes dangerous cost-cutting measures. All of the airline's planes were purchased used from other airlines, very little training was provided to workers, and contractors were used for maintenance and other services. The company quickly developed a reputation for its lax safety. In 1995, the military refused ValuJet's bid to fly military personnel over safety worries, and officials at the FAA wanted the airline to be grounded.",
+                        "GeorgiaSkies | GeorgiaSkies was an American commuter airline brand founded by Pacific Air Holdings to operate flights in Georgia after the airline was awarded an Essential Air Service contract to serve Athens and Macon, Georgia. The airline started flights on September 29, 2008 and used the airline identifiers and call signs of its parent company Pacific Wings. The airline was headquartered in Dallas, Texas.",
+                        "William Wirt Clayton | William Wirt Clayton (1812–1885) was the son of noted Georgia politician Augustin Smith Clayton. In Atlanta, Georgia, W. W. Clayton became a judge, director of the Western and Atlantic Railroad, tax collector for Fulton County, Georgia and an officer of the Georgia National Bank.",
+                        "Air South (Georgia) | Air South was an airline from the United States. Founded as Nationwide Airlines Southeast in 1969, the company had its headquarters in St. Simons, Georgia. Out of its base at Atlanta Municipal Airport, Air South operated regional scheduled passenger flights within the southeastern USA, using a small fleet of Fairchild F-27 and Martin 4-0-4 aircraft, as well as the Beechcraft Model 99.",
+                        "Clayton County, Georgia | Clayton County is a county located in the north central portion of the U.S. state of Georgia. As of the 2010 census, the population was 259,424. The county seat is Jonesboro.",
+                        "Other retrieved pages have titles: `Jonesboro, Georgia`, `National Register of Historic Places listings in Clayton County, Georgia`, `Clayton, Georgia`, `Cara Operations`, `Eurex Airlines`, `Belair (airline)`, `Keisha Waites`, `Olin Corporation`, `Morrow, Georgia`, `Georgia Power Company Corporate Headquarters`, `Clayton County Public Schools`, `World Airways`, `Clayton County Library System`, `Delta Express`, `MAIR Holdings`, `Clayton County International Park`, `C-TRAN (Georgia)`, `Rabun County, Georgia`, `PrivatAir`, `Frontier Airlines Holdings`, `Atlantic Coast Airlines`, `Go! Mokulele`, `Pacific Wings`, `Swiss Global Air Lines`, `Kenmore Air`."
+                      ],
+                      "is_error": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "turn_budget": "Turn 2 of 8 (6 more after this one).",
+              "next_thought": "The claim: Candi Kubeck was captain of a plane. That plane was operated by the Swiss company headquartered in Clayton County, Georgia. Need identify relevant Wikipedia titles. Search results show Candi Kubeck captain of ValuJet Flight 592; ValuJet Airlines headquartered in unincorporated Clayton County, Georgia, American low-cost carrier not Swiss. Claim says Swiss company headquartered in Clayton County—likely false/conflated. Need gather titles relevant to verifying/refuting: Candi Kubeck, ValuJet Flight 592, ValuJet Airlines, Clayton County Georgia maybe. Need maybe Swiss company headquartered in Clayton County is \"Swissport\"? headquartered in Opfikon Switzerland; has North American HQ? But claim says Swiss company headquartered in Clayton County, Georgia. Could refer to \"Swissair\"? Plane operated by Swiss company headquartered in Clayton County? Need be careful.\n\nNeed produce titles via submit eventually. We have enough? Need maybe lookup pages to confirm details and exact titles. Use lookup for Candi Kubeck, ValuJet Flight 592, ValuJet Airlines. Maybe search for Swiss company Clayton County Georgia to see if any company. But objective find all Wikipedia titles relevant. Let's lookup key pages.",
+              "tool_calls": {
+                "tool_calls": [
+                  {
+                    "id": "call_1_0",
+                    "name": "lookup_wikipedia",
+                    "args": {
+                      "title": "Candi Kubeck"
+                    }
+                  },
+                  {
+                    "id": "call_1_1",
+                    "name": "lookup_wikipedia",
+                    "args": {
+                      "title": "ValuJet Flight 592"
+                    }
+                  },
+                  {
+                    "id": "call_1_2",
+                    "name": "lookup_wikipedia",
+                    "args": {
+                      "title": "ValuJet Airlines"
+                    }
+                  },
+                  {
+                    "id": "call_1_3",
+                    "name": "search_wikipedia",
+                    "args": {
+                      "query": "Swiss company headquartered in Clayton County Georgia"
+                    }
+                  }
+                ],
+                "tool_call_results": {
+                  "tool_call_results": [
+                    {
+                      "call_id": "call_1_0",
+                      "name": "lookup_wikipedia",
+                      "value": "Candalyn \"Candi\" Kubeck (née Chamberlain, May 10, 1961May 11, 1996) was an American commercial airline pilot and the captain of ValuJet Flight 592. This flight crashed in the Everglades on May 11, 1996, after oxygen generators illegally placed in a cargo hold started and maintained a fire that disrupted aircraft functionality and flooded the cabin and cockpit with smoke. The crash made Kubeck the first female captain to die in a commercial airline crash.",
+                      "is_error": false
+                    },
+                    {
+                      "call_id": "call_1_1",
+                      "name": "lookup_wikipedia",
+                      "value": "ValuJet Flight 592 was a regularly scheduled flight from Miami International Airport to Hartsfield-Jackson Atlanta International Airport. On May 11, 1996, the ValuJet Airlines McDonnell-Douglas DC-9 operating the route crashed into the Everglades about 11 minutes after taking off from Miami as a result of a fire in the cargo compartment caused by improperly stored cargo. All 110 people on board perished. The airline already had a poor safety record before the crash, and the accident brought widespread attention to the airline's problems. The airline was grounded for several months after the accident. When operations resumed, ValuJet's reputation was so tarnished that it was forced to merge with AirTran Airways and rebrand itself as such to stay in business. To date, the accident remains the deadliest in the history of Florida.",
+                      "is_error": false
+                    },
+                    {
+                      "call_id": "call_1_2",
+                      "name": "lookup_wikipedia",
+                      "value": "ValuJet Airlines was an American low-cost carrier, headquartered in unincorporated Clayton County, Georgia, that operated regularly scheduled domestic and international flights in the Eastern United States and Canada during the 1990s. The company was founded in 1992 and was known for its sometimes dangerous cost-cutting measures. All of the airline's planes were purchased used from other airlines, very little training was provided to workers, and contractors were used for maintenance and other services. The company quickly developed a reputation for its lax safety. In 1995, the military refused ValuJet's bid to fly military personnel over safety worries, and officials at the FAA wanted the airline to be grounded.",
+                      "is_error": false
+                    },
+                    {
+                      "call_id": "call_1_3",
+                      "name": "search_wikipedia",
+                      "value": [
+                        "William Wirt Clayton | William Wirt Clayton (1812–1885) was the son of noted Georgia politician Augustin Smith Clayton. In Atlanta, Georgia, W. W. Clayton became a judge, director of the Western and Atlantic Railroad, tax collector for Fulton County, Georgia and an officer of the Georgia National Bank.",
+                        "Clayton County, Georgia | Clayton County is a county located in the north central portion of the U.S. state of Georgia. As of the 2010 census, the population was 259,424. The county seat is Jonesboro.",
+                        "Jonesboro, Georgia | Jonesboro is a city in Clayton County, Georgia, United States. The population was 4,724 as of the 2010 census. The city is the county seat of Clayton County.",
+                        "National Register of Historic Places listings in Clayton County, Georgia | National Register of Historic Places listings in Clayton County, Georgia",
+                        "Clayton, Georgia | Clayton is a city in Rabun County, Georgia, United States. The population was 2,019 at the 2000 census. The city is the county seat of Rabun County and is located in the Blue Ridge Mountains.",
+                        "Other retrieved pages have titles: `Keisha Waites`, `Olin Corporation`, `Morrow, Georgia`, `Georgia Power Company Corporate Headquarters`, `Clayton County Public Schools`, `Clayton County Library System`, `Clayton County International Park`, `ValuJet Airlines`, `C-TRAN (Georgia)`, `Rabun County, Georgia`, `Morrow High School (Georgia)`, `Georgia's 60th House district`, `Gwinnett County Transit`, `Cobb Community Transit`, `Lake City, Georgia`, `Bonanza, Georgia`, `Irondale, Georgia`, `List of Georgia (U.S. state) companies`, `Brooker and Clayton's Georgia Minstrels`, `Ellenwood, Georgia`, `Clayton Banking Company Building`, `Conley, Georgia`, `NCR Corporation`, `Swiss Mutual Fund`, `Georgia Power`."
+                      ],
+                      "is_error": false
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "turn_budget": "Turn 3 of 8 (5 more after this one).",
+              "next_thought": "The claim: Candi Kubeck was captain of a plane operated by Swiss company headquartered in Clayton County, Georgia. Actually ValuJet was American, not Swiss. Relevant titles: Candi Kubeck, ValuJet Flight 592, ValuJet Airlines. Submit.",
+              "tool_calls": {
+                "tool_calls": [
+                  {
+                    "id": "call_2_0",
+                    "name": "submit",
+                    "args": {
+                      "titles": [
+                        "Candi Kubeck",
+                        "ValuJet Flight 592",
+                        "ValuJet Airlines"
+                      ]
+                    }
+                  }
+                ],
+                "tool_call_results": {
+                  "tool_call_results": [
+                    {
+                      "call_id": "call_2_0",
+                      "name": "submit",
+                      "value": {
+                        "titles": [
+                          "Candi Kubeck",
+                          "ValuJet Flight 592",
+                          "ValuJet Airlines"
+                        ]
+                      },
+                      "is_error": false
+                    }
+                  ]
+                }
+              },
+              "titles": [
+                "Candi Kubeck",
+                "ValuJet Flight 592",
+                "ValuJet Airlines"
+              ]
+            }
+          ]
+        },
+        "tools": [
+          "search_wikipedia, whose description is <desc>Returns top-5 results and then the titles of the top-5 to top-30 results.</desc>. It takes arguments {'query': {'type': 'string'}}.",
+          "lookup_wikipedia, whose description is <desc>Returns the text of the Wikipedia page, if it exists.</desc>. It takes arguments {'title': {'type': 'string'}}.",
+          "submit, whose description is <desc>Submit the final outputs for the task.</desc>. It takes arguments {'titles': {'items': {'type': 'string'}, 'type': 'array', 'description': '${titles}'}}."
+        ],
+        "claim": "Candi Kubeck was the captain of a plane. That plane was operated by the Swiss company headquartered in Clayton County, Georgia.",
+        "turn_budget": "Turn 1 of 8 (7 more after this one).",
+        "tool_calls": {
+          "tool_calls": [
+            {
+              "id": null,
+              "name": "search_wikipedia",
+              "args": {
+                "query": "Candi Kubeck captain plane"
+              }
+            },
+            {
+              "id": null,
+              "name": "search_wikipedia",
+              "args": {
+                "query": "Swiss company headquartered Clayton County Georgia airline"
+              }
+            }
+          ]
+        },
+        "next_thought": "The user wants me to find Wikipedia titles relevant to verifying the claim. Let me analyze the claim:\n\n\"Candi Kubeck was the captain of a plane. That plane was operated by the Swiss company headquartered in Clayton County, Georgia.\"\n\nKey elements:\n1. Candi Kubeck - captain of a plane\n2. The plane was operated by a Swiss company headquartered in Clayton County, Georgia\n\nCandi Kubeck was the captain of ValuJet Flight 592. ValuJet was headquartered in Clayton County, Georgia. But the claim says \"Swiss company\" - that seems off. Let me search for information.\n\nLet me search for Candi Kubeck and the related topics."
       }
     ],
     "signature": {
-      "instructions": "To verify the given claim, you will start by analyzing the claim and identifying key entities and concepts. Then, you will use the search_wikipedia tool to find relevant Wikipedia pages related to the claim, and iterate through the results to extract useful information. If necessary, use the lookup_wikipedia tool to retrieve specific Wikipedia pages. After gathering sufficient information, use the finish tool to provide the final Wikipedia titles relevant to verifying or refuting the claim.\n\nYou will be given a claim, and your goal is to finish with a list of relevant Wikipedia titles.\n\nTo achieve this, you will interleave your thoughts about the current situation, choose the next tool to use, and provide the necessary arguments for that tool. The tools available are:\n\n1. search_wikipedia: This tool returns the top-5 results and then the titles of the top-5 to top-30 results. It takes a query string as an argument in JSON format.\n2. lookup_wikipedia: This tool returns the text of a specific Wikipedia page, if it exists. It takes a title string as an argument in JSON format.\n3. finish: This tool signals that the final outputs, i.e., the list of Wikipedia titles, are now available and marks the task as complete. It takes any additional information as arguments in JSON format.\n\nKeep your thoughts and actions clear and concise, and use the tools effectively to verify or refute the claim.",
+      "instructions": "Find all Wikipedia page titles relevant to verifying or refuting the claim.\n\nTask context: Each claim is a multi-hop (2-3 hop) fact-verification statement, usually built from two sentences: the first identifies a key entity indirectly through relationships (e.g., 'the composer of X', 'the father of Y', 'the type of area where Z is typically found'), and the second states an additional fact about it. Many claims are subtly corrupted by a minimal perturbation (wrong genre, nationality, occupation, family, cast, or date), so your title set must include the pages that expose the true facts, whether they support or contradict the claim.\n\nStrategy:\n1. Decompose the claim into atomic assertions. List every named entity and every indirectly described entity that must be resolved.\n2. Resolve indirect descriptions one hop at a time: find and read the describing page (the work, the person, the place, the habitat) to identify the hidden entity. Both the describing page and the identified entity's own page are usually relevant titles.\n3. Check every attribute the claim asserts (profession, nationality, genre, family membership, relationships, dates) against the retrieved page text. If the claim is false, the page that reveals the corruption is essential evidence.\n4. Assemble the minimal complete set of titles covering every hop: typically the anchor entity page(s), the page(s) resolving the indirect description, and the page(s) confirming or refuting the final fact (usually 2-4 titles).\n\nTool use:\n- Use `search_wikipedia` with short, distinctive queries (entity names or key claim phrases). Issue several independent searches in the same turn to save budget. Scan both the top-5 snippets and the 'Other retrieved pages have titles' list for candidates.\n- Use `lookup_wikipedia` to read a page's full text when a snippet is insufficient or to confirm an exact title.\n- Do not repeat a query that already appears in the history; build on what is already retrieved.\n\nOutput:\n- `titles` must be exact Wikipedia page titles as they appear in the search/lookup results.\n- Include only pages whose content directly checks an assertion in the claim; omit loosely related pages.\n- Include refuting pages: evidence titles are needed whether the claim is true or false.\n\nYou are an Agent. Use the supplied tools to produce `titles` from `claim`.\nCall tools when more information is needed. Budget your turns: most claims need only 1-2 search turns and 0-2 lookups.\nWhen the final answer is ready, call `submit` with `titles`. Do not submit until every entity in the claim is resolved and every assertion is covered by at least one retrieved page.\nThe available tools are: `search_wikipedia`, `lookup_wikipedia`, `submit`.",
       "fields": [
         {
           "prefix": "Claim:",
           "description": "${claim}"
         },
         {
-          "prefix": "Trajectory:",
-          "description": "${trajectory}"
+          "prefix": "History:",
+          "description": "${history}"
+        },
+        {
+          "prefix": "Tools:",
+          "description": "${tools}"
+        },
+        {
+          "prefix": "Turn Budget:",
+          "description": "Your current turn and how many turns remain before you must submit."
         },
         {
           "prefix": "Next Thought:",
           "description": "${next_thought}"
         },
         {
-          "prefix": "Next Tool Name:",
-          "description": "${next_tool_name}"
-        },
-        {
-          "prefix": "Next Tool Args:",
-          "description": "${next_tool_args}"
-        }
-      ]
-    },
-    "lm": null
-  },
-  "extract.predict": {
-    "traces": [],
-    "train": [],
-    "demos": [
-      {
-        "augmented": true,
-        "claim": "This director is known for his work on Miss Potter. The Academy of Motion Picture Arts and Sciences presents the award in which he was nominated for his work in \"Babe\".",
-        "trajectory": "[[ ## thought_0 ## ]]\nTo verify the claim, we need to find the director known for his work on Miss Potter and check if he was nominated for an award by the Academy of Motion Picture Arts and Sciences for his work in \"Babe\". We can start by searching for the director of Miss Potter on Wikipedia.\n\n[[ ## tool_name_0 ## ]]\nsearch_wikipedia\n\n[[ ## tool_args_0 ## ]]\n{\"query\": \"Miss Potter director\"}\n\n[[ ## observation_0 ## ]]\n[1] \u00abMiss Potter | Miss Potter is a 2006 Anglo-American biographical fiction family drama film directed by Chris Noonan. It is a biographical film of children's author and illustrator Beatrix Potter, and combines stories from her own life with animated sequences featuring characters from her stories, such as Peter Rabbit. Scripted by Richard Maltby, Jr., the director of the Tony-winning Broadway revue, \"Fosse\", the film stars Ren\u00e9e Zellweger in the title role; Ewan McGregor as her publisher and fianc\u00e9, Norman Warne; and Lloyd Owen as solicitor William Heelis. Emily Watson stars as Warne's sister, Millie. Lucy Boynton also stars as the young Beatrix Potter. It was filmed in St. Peter's Square Hammersmith, Cecil Court, Osterley Park, Covent Garden, the Isle of Man, Scotland and the Lake District. \"Miss Potter\" was released on 29 December 2006 so that the film could compete for the 2007 Academy Awards. The film was intended to be released generally on 12 January 2007, but Variety.com reported that the Weinstein Company had decided to push a wider release date until after the Academy Awards on 25 February 2007. The date seemed to fluctuate a number of times, but the Weinstein Company website ultimately listed its release date as 9 March. The film received generally positive reviews and earned Zellweger her sixth Golden Globe nomination.\u00bb\n[2] \u00abSally Potter | Charlotte Sally Potter, OBE (born 19 September 1949) is an English film director and screenwriter.\u00bb\n[3] \u00abThe Story of Miss Moppet | The Story of Miss Moppet is a tale about teasing, featuring a kitten and a mouse, that was written and illustrated by Beatrix Potter. It was published by Frederick Warne & Co for the 1906 Christmas season. Potter was born in London in 1866, and between 1902 and 1905 published a series of small format children's books with Warne. In 1906, she experimented with an atypical panorama design for \"Miss Moppet\", which booksellers disliked; the story was reprinted in 1916 in small book format.\u00bb\n[4] \u00abH. C. Potter | Henry Codman Potter (sometimes II or Jr; November 13, 1904 \u2013 August 31, 1977) was an American theatrical producer and director and film director.\u00bb\n[5] \u00abJulia Galloway | Julia Galloway is a potter who creates utilitarian work, and is a professor and Director of the School of Art at the University of Montana-Missoula.\u00bb\n[6] \u00abOther retrieved pages have titles: `Melissa Potter`, `Madeleine Potter`, `Gerald Potterton`, `Fiona Weir`, `The Tales of Beatrix Potter`, `Bill Hays (director)`, `Chanida Phaengdara Potter`, `The Potters (film)`, `Bonnie Wright`, `Pottersville (film)`, `Miss Granny`, `Chris Columbus (filmmaker)`, `Homan Potterton`, `At the Potter's Wheel`, `Jacinta John`, `Potter's Clay`, `William C. Potter`, `B\u00e4rbel Wartenberg-Potter`, `Private Potter`, `Stephen Woolfenden`, `Fiona Shaw`, `Primrose Potter`, `The Party (2017 film)`, `The Girl in the Caf\u00e9`, `Tracy Potter`.\u00bb\n\n[[ ## thought_1 ## ]]\nThe search results indicate that the director of the film \"Miss Potter\" is Chris Noonan. Now, we need to check if Chris Noonan was nominated for an award by the Academy of Motion Picture Arts and Sciences for his work in \"Babe\".\n\n[[ ## tool_name_1 ## ]]\nsearch_wikipedia\n\n[[ ## tool_args_1 ## ]]\n{\"query\": \"Chris Noonan Babe nomination\"}\n\n[[ ## observation_1 ## ]]\n[1] \u00abChris Noonan | Chris Noonan (born 14 November 1952) is a Sydney-based Australian filmmaker and actor best known for the family film \"Babe\" (1995), for which he was nominated for both the Academy Award for Best Director and Academy Award for Best Adapted Screenplay.\u00bb\n[2] \u00abBabe (film) | Babe is a 1995 Australian-American comedy-drama film directed by Chris Noonan, produced by George Miller, and written by both. It is an adaptation of Dick King-Smith's 1983 novel \"The Sheep-Pig\", also known as \"Babe: The Gallant Pig\" in the US, which tells the story of a pig who wants to be a sheepdog. The main animal characters are played by a combination of real and animatronic pigs and Border Collies.\u00bb\n[3] \u00abChris Noonan (ice hockey) | Chris Noonan (born September 22, 1988) is an American ice hockey goaltender.\u00bb\n[4] \u00abChris Noonan (disambiguation) | Chris Noonan (born 1952) is an Australian filmmaker.\u00bb\n[5] \u00abChris Noonan (academic) | Chris Noonan is a New Zealand legal academic in trade, competition and company law at the University of Auckland. He was appointed the first Chief Trade Adviser to the Pacific Islands Forum in 2009, and resigned from that position on September 2011 and was succeeded by Edwini Kessie, a legal practitioner. He has a PhD and LLB from the University of Auckland.\u00bb\n[6] \u00abOther retrieved pages have titles: `Michael Noonan (filmmaker)`, `Michael O'Keefe`, `The Wife (1995 film)`, `Miss Potter`, `Sin\u00e9ad Noonan`, `Wade Noonan`, `Nick Noonan`, `Read my lips: no new taxes`, `Songs of the Latin Skies`, `Vietnam (miniseries)`, `Daniel Noonan`, `Karl Noonan`, `Danny Noonan (American football)`, `Thomas P. Noonan Jr.`, `Michael Noonan`, `Nathan Gamble`, `Danny Noonan (Australian footballer)`, `Brian Noonan`, `Edward C. Noonan`, `Rick Noonan`, `Tom Noonan`, `I Told You So (Karmin song)`, `Pat Noonan`, `Jay Friedkin`, `Chris Joseph (writer\/artist)`.\u00bb\n\n[[ ## thought_2 ## ]]\nWe have found that Chris Noonan was the director of \"Miss Potter\" and was nominated for an award by the Academy of Motion Picture Arts and Sciences for his work in \"Babe\". To verify the claim, we need to confirm that the award nomination was for the film \"Babe\". We can do this by looking up the Wikipedia page for Chris Noonan and checking the awards and nominations section.\n\n[[ ## tool_name_2 ## ]]\nlookup_wikipedia\n\n[[ ## tool_args_2 ## ]]\n{\"title\": \"Chris Noonan\"}\n\n[[ ## observation_2 ## ]]\nChris Noonan (born 14 November 1952) is a Sydney-based Australian filmmaker and actor best known for the family film \"Babe\" (1995), for which he was nominated for both the Academy Award for Best Director and Academy Award for Best Adapted Screenplay.\n\n[[ ## thought_3 ## ]]\nWe have verified the claim by finding the director of \"Miss Potter\" and checking if he was nominated for an award by the Academy of Motion Picture Arts and Sciences for his work in \"Babe\". The director, Chris Noonan, was indeed nominated for the Academy Award for Best Director and Academy Award for Best Adapted Screenplay for the film \"Babe\". We can now conclude that the claim is true.\n\n[[ ## tool_name_3 ## ]]\nfinish\n\n[[ ## tool_args_3 ## ]]\n{\"titles\": [\"Chris Noonan\", \"Babe (film)\", \"Miss Potter\"]}\n\n[[ ## observation_3 ## ]]\nFailed to execute: Arg titles is not in the tool's args.",
-        "reasoning": "The claim states that a director known for his work on Miss Potter was nominated for an award by the Academy of Motion Picture Arts and Sciences for his work in \"Babe\". We first searched for the director of Miss Potter and found that it was Chris Noonan. Then, we checked if Chris Noonan was nominated for an award for his work in \"Babe\" and found that he was nominated for the Academy Award for Best Director and Academy Award for Best Adapted Screenplay. This verifies the claim.",
-        "titles": [
-          "Chris Noonan",
-          "Babe (film)",
-          "Miss Potter",
-          "Academy Award for Best Director",
-          "Academy Award for Best Adapted Screenplay"
-        ]
-      }
-    ],
-    "signature": {
-      "instructions": "You are a fact-checker tasked with verifying the accuracy of claims. To do this, you will need to find all relevant Wikipedia titles that can help verify or refute the claim. Your goal is to provide a list of titles that are directly related to the claim, which will aid in determining its validity. Please use your knowledge of Wikipedia and its search functionality to identify the most pertinent titles.",
-      "fields": [
-        {
-          "prefix": "Claim:",
-          "description": "${claim}"
-        },
-        {
-          "prefix": "Trajectory:",
-          "description": "${trajectory}"
-        },
-        {
-          "prefix": "Reasoning: Let's think step by step in order to",
-          "description": "${reasoning}"
-        },
-        {
-          "prefix": "Titles:",
-          "description": "${titles}"
+          "prefix": "Tool Calls:",
+          "description": "${tool_calls}"
         }
       ]
     },
@@ -89,7 +487,7 @@
   "metadata": {
     "dependency_versions": {
       "python": "3.12",
-      "dspy": "2.6.10",
+      "dspy": "3.5.1",
       "cloudpickle": "3.1"
     }
   }

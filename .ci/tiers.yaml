@@ -102,3 +102,7 @@ overrides:
     tier: monthly
     timeout: 1500
     reason: Long-context summarization over a corpus; high token spend.
+  - path: agents/DSPy/DSPy_Agents.ipynb
+    tier: monthly
+    timeout: 5400
+    reason: Indexes 5.2M Wikipedia abstracts (about 10 GB of memory), then runs a MIPROv2 optimization; about 40 minutes.
