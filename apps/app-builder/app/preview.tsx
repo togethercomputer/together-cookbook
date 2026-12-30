@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo } from "react";
+import { useEffect, useMemo, useRef } from "react";
 import { transform } from "sucrase";
 
 // The packages that a generated app can import
@@ -48,9 +48,12 @@ function buildPage(code: string) {
 
 export function Preview({ code, onError }: { code: string; onError: (error: string) => void }) {
   const page = useMemo(() => buildPage(code), [code]);
+  const frameRef = useRef<HTMLIFrameElement>(null);
 
   useEffect(() => {
-    const handleMessage = ({ data }: MessageEvent) => {
+    // Take errors from the preview only, not from other windows
+    const handleMessage = ({ data, source }: MessageEvent) => {
+      if (source !== frameRef.current?.contentWindow) return;
       if (data?.previewError) onError(data.previewError);
     };
     window.addEventListener("message", handleMessage);
@@ -60,6 +63,7 @@ export function Preview({ code, onError }: { code: string; onError: (error: stri
   // Without allow-same-origin, the generated code can't reach this app or its cookies
   return (
     <iframe
+      ref={frameRef}
       title="Preview"
       srcDoc={page}
       sandbox="allow-scripts allow-forms allow-modals"
