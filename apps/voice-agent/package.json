@@ -12,6 +12,7 @@
     "test-call": "node --env-file=.env test-call.ts"
   },
   "dependencies": {
+    "twilio": "^6.4.1",
     "ws": "^8.23.4"
   }
 }

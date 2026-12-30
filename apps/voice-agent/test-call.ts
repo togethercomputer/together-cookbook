@@ -1,6 +1,7 @@
 // Calls the agent without a phone. This script plays Twilio's part, speaks the
 // caller's lines, and saves both sides of the call to call.wav.
 import { writeFileSync } from "node:fs";
+import twilioSdk from "twilio";
 import WebSocket from "ws";
 import { phoneToPcm } from "./audio.ts";
 import { speak } from "./together.ts";
@@ -28,7 +29,20 @@ const lines = await Promise.all(
   })),
 );
 
-const twilio = new WebSocket("ws://localhost:3001/call");
+// Ask the server where to stream the call, in a request signed the way Twilio signs it
+const signature = twilioSdk.getExpectedTwilioSignature(
+  process.env.TWILIO_AUTH_TOKEN!,
+  "https://localhost:3001/voice",
+  {},
+);
+const response = await fetch("http://localhost:3001/voice", {
+  method: "POST",
+  headers: { "X-Twilio-Signature": signature },
+});
+const address = (await response.text()).match(/wss:\/\/(.+?)"/);
+if (!address) throw new Error("The server refused the call. Restart it and try again.");
+
+const twilio = new WebSocket(`ws://${address[1]}`);
 const send = (message: object) => twilio.send(JSON.stringify(message));
 
 let toPlay: (Buffer | string)[] = []; // the agent's audio, and its marks

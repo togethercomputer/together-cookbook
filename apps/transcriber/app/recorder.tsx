@@ -5,20 +5,33 @@ import { useEffect, useRef, useState } from "react";
 export function Recorder({ onRecorded }: { onRecorded: (file: File) => void }) {
   const [seconds, setSeconds] = useState(0);
   const [levels, setLevels] = useState<number[]>([]);
+  const [isStarting, setIsStarting] = useState(false);
   const [isRecording, setIsRecording] = useState(false);
   const [error, setError] = useState("");
   const stopRef = useRef<(keep: boolean) => void>(() => {});
 
-  // Turn off the microphone if you leave this screen while recording
+  // Turn off the microphone if you leave this screen
   useEffect(() => () => stopRef.current(false), []);
 
   async function start() {
     setError("");
+    setIsStarting(true);
+    let hasLeft = false;
+    stopRef.current = () => {
+      hasLeft = true;
+    };
+
     let microphone: MediaStream;
     try {
       microphone = await navigator.mediaDevices.getUserMedia({ audio: true });
     } catch {
       setError("Allow microphone access in your browser to record.");
+      return;
+    } finally {
+      setIsStarting(false);
+    }
+    if (hasLeft) {
+      microphone.getTracks().forEach((track) => track.stop());
       return;
     }
 
@@ -84,7 +97,8 @@ export function Recorder({ onRecorded }: { onRecorded: (file: File) => void }) {
       )}
       <button
         onClick={isRecording ? () => stopRef.current(true) : start}
-        className="flex items-center gap-2 rounded-full bg-foreground px-5 py-2.5 text-sm text-background hover:opacity-85"
+        disabled={isStarting}
+        className="flex items-center gap-2 rounded-full bg-foreground px-5 py-2.5 text-sm text-background hover:opacity-85 disabled:opacity-50"
       >
         <span
           className={`size-2.5 bg-red-500 ${isRecording ? "rounded-xs" : "rounded-full"}`}

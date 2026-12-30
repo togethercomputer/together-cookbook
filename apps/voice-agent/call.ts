@@ -45,9 +45,9 @@ export function handleCall(twilio: WebSocket) {
 
   const transcriber = transcribe({
     onSpeech() {
-      if (!isSpeaking) return;
-      // The caller is talking over the agent, so stop and listen
+      // The caller is talking, so drop any reply that's on its way, and listen
       turn.abort();
+      if (!isSpeaking) return;
       send({ event: "clear" });
       isSpeaking = false;
       console.log("        (interrupted)");

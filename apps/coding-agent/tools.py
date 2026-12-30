@@ -1,5 +1,7 @@
 import difflib
+import os
 import re
+import signal
 import subprocess
 from pathlib import Path
 
@@ -62,17 +64,28 @@ def run_command(command):
     if not Confirm.ask(f"Run [bold]{escape(command)}[/bold]?", default=True):
         return "The user declined to run this command."
 
-    result = subprocess.run(
+    process = subprocess.Popen(
         command,
         shell=True,
         cwd=workspace,
-        capture_output=True,
+        stdout=subprocess.PIPE,
+        stderr=subprocess.STDOUT,
         text=True,
-        timeout=60,
+        start_new_session=True,  # So the command can be stopped with all it started
     )
-    output = result.stdout + result.stderr
+    try:
+        output, _ = process.communicate(timeout=60)
+        result = f"Exit code {process.returncode}"
+    except subprocess.TimeoutExpired:
+        os.killpg(process.pid, signal.SIGKILL)
+        output, _ = process.communicate()
+        result = "Stopped, because it was still running after 60 seconds"
+    except KeyboardInterrupt:
+        os.killpg(process.pid, signal.SIGKILL)
+        raise
+
     console.print(output, style="bright_black", markup=False, highlight=False)
-    return f"Exit code {result.returncode}\n{output}"
+    return f"{result}\n{output}"
 
 
 def tool(function, description, **parameters):

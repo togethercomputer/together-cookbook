@@ -21,6 +21,10 @@ export function transcribe(caller: {
   });
   const socket = new WebSocket(`wss://api.together.ai/v1/realtime?${query}`, { headers });
 
+  // Keep what the caller says while the connection opens, then send it
+  const early: string[] = [];
+  socket.on("open", () => early.forEach((message) => socket.send(message)));
+
   socket.on("message", (data) => {
     const event = JSON.parse(data.toString());
     if (event.type === "conversation.item.input_audio_transcription.delta") {
@@ -33,9 +37,10 @@ export function transcribe(caller: {
 
   return {
     send(phoneAudio: Buffer) {
-      if (socket.readyState !== WebSocket.OPEN) return;
       const audio = phoneToPcm(phoneAudio).toString("base64");
-      socket.send(JSON.stringify({ type: "input_audio_buffer.append", audio }));
+      const message = JSON.stringify({ type: "input_audio_buffer.append", audio });
+      if (socket.readyState === WebSocket.CONNECTING) early.push(message);
+      if (socket.readyState === WebSocket.OPEN) socket.send(message);
     },
     close: () => socket.close(),
   };

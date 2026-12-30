@@ -10,6 +10,7 @@ entrypoints:
     command: >-
       npm ci --no-audit --no-fund &&
       npm install --no-save --no-audit --no-fund tsx &&
+      export TWILIO_AUTH_TOKEN=$(openssl rand -hex 16) &&
       { node --import tsx server.ts > /dev/null 2>&1 & } &&
       trap "kill $!" EXIT &&
       sleep 3 &&
