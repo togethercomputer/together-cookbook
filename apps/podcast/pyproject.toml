@@ -1,0 +1,10 @@
+[project]
+name = "podcast"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "pydantic>=2.14.4",
+    "pypdf>=7.4.2",
+    "rich>=14.3.4",
+    "together>=3.7.0",
+]

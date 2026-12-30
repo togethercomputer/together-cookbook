@@ -1,0 +1,35 @@
+# CI manifest (DX-1042): entrypoints for this demo folder.
+# See .ci/run_examples.py for the schema.
+entrypoints:
+  - path: typescript/server.ts
+    kind: script
+    tier: weekly
+    reason: Starts the API and sends it one message.
+    # tsx runs the TypeScript file when the runner's Node is older than 24.
+    command: >-
+      npm ci --no-audit --no-fund &&
+      npm install --no-save --no-audit --no-fund tsx &&
+      export CHAT_API_KEY=ci-test-key PORT=3901 &&
+      { node --import tsx server.ts & } &&
+      trap "kill $!" EXIT &&
+      sleep 3 &&
+      curl -sS --fail-with-body http://localhost:3901/chat
+      -H "Authorization: Bearer $CHAT_API_KEY"
+      -H "Content-Type: application/json"
+      -d '{"message": "Say hello."}'
+  - path: python/main.py
+    kind: script
+    tier: weekly
+    reason: Starts the API and sends it one message.
+    command: >-
+      python -m pip install -q uv &&
+      uv venv -q --clear --python 3.14 &&
+      uv pip install -q -r requirements.txt &&
+      export CHAT_API_KEY=ci-test-key &&
+      { .venv/bin/uvicorn main:app --port 3902 & } &&
+      trap "kill $!" EXIT &&
+      sleep 5 &&
+      curl -sS --fail-with-body http://localhost:3902/chat
+      -H "Authorization: Bearer $CHAT_API_KEY"
+      -H "Content-Type: application/json"
+      -d '{"message": "Say hello."}'
