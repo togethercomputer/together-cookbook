@@ -11,8 +11,9 @@ function Section({ title, children }: { title: string; children: ReactNode }) {
 }
 
 export function Site({ resume }: { resume: Resume }) {
-  const { name, headline, about, location, links, experience, projects, education, skills } =
-    resume;
+  const { name, headline, about, location, experience, projects, education, skills } = resume;
+  // Leave out anything that isn't a web or email address, such as a script
+  const links = resume.links.filter(({ url }) => /^(https?|mailto):/i.test(url));
 
   return (
     <article className="bg-stone-50 px-6 py-16 font-[family-name:system-ui] text-stone-900 md:py-24">

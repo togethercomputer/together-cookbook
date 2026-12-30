@@ -43,6 +43,7 @@ export default function Tutor() {
       let pages = sources;
       if (messages.length === 0) {
         // The first message is the topic, so find pages about it
+        setSources([]);
         pages = await (await post("/api/sources", { topic: text, level })).json();
         setSources(pages);
       }
