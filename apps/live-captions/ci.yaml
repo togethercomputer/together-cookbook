@@ -1,0 +1,10 @@
+# CI manifest (DX-1042): entrypoints for this demo folder.
+# See .ci/run_examples.py for the schema.
+entrypoints:
+  - path: package.json
+    kind: app
+    tier: weekly
+    reason: Builds and type-checks the app. Makes no model calls.
+    build:
+      - npm ci --no-audit --no-fund
+      - npm run build

@@ -72,6 +72,7 @@ While the code examples are primarily written in Python/JS, the concepts can be 
 | [Coding Agent](https://github.com/togethercomputer/together-cookbook/tree/main/apps/coding-agent) | A Python agent that reads code, edits files, and runs tests with your approval, using GLM-5.3. | — |
 | [Phone Voice Agent](https://github.com/togethercomputer/together-cookbook/tree/main/apps/voice-agent) | A TypeScript agent that answers a Twilio number, books a table, and stops talking when the caller interrupts. | — |
 | [Audio Transcription App](https://github.com/togethercomputer/together-cookbook/tree/main/apps/transcriber) | A Next.js app that records or uploads audio, transcribes it with Whisper, and summarizes it. | — |
+| [Live Captions App](https://github.com/togethercomputer/together-cookbook/tree/main/apps/live-captions) | A Next.js app that shows captions while you speak, with realtime transcription over WebRTC. | — |
 | [AI Search Engine](https://github.com/togethercomputer/together-cookbook/tree/main/apps/search-engine) | A Next.js app that finds web sources with Exa and writes cited answers with Kimi K3.1 Pro. | — |
 | [App Builder](https://github.com/togethercomputer/together-cookbook/tree/main/apps/app-builder) | A Next.js app that turns a prompt into a working React app with Kimi K3 and runs it in the browser. | — |
 | [Resume to Website](https://github.com/togethercomputer/together-cookbook/tree/main/apps/resume-site) | A Next.js app that turns a PDF resume into a website you can download, with structured outputs. | — |
