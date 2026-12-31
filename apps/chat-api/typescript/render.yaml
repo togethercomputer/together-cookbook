@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: chat-api
+    runtime: node
+    plan: free
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: TOGETHER_API_KEY
+        sync: false
+      - key: CHAT_API_KEY
+        generateValue: true

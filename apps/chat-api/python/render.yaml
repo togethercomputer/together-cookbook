@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: chat-api
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: TOGETHER_API_KEY
+        sync: false
+      - key: CHAT_API_KEY
+        generateValue: true

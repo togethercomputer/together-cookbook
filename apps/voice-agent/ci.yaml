@@ -1,0 +1,17 @@
+# CI manifest (DX-1042): entrypoints for this demo folder.
+# See .ci/run_examples.py for the schema.
+entrypoints:
+  - path: test-call.ts
+    kind: script
+    tier: weekly
+    reason: One simulated call of about 30 seconds on serverless models. Needs no Twilio account.
+    timeout: 300
+    # tsx runs the TypeScript files when the runner's Node is older than 24.
+    command: >-
+      npm ci --no-audit --no-fund &&
+      npm install --no-save --no-audit --no-fund tsx &&
+      export TWILIO_AUTH_TOKEN=$(openssl rand -hex 16) &&
+      { node --import tsx server.ts > /dev/null 2>&1 & } &&
+      trap "kill $!" EXIT &&
+      sleep 3 &&
+      node --import tsx test-call.ts

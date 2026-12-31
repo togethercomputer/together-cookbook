@@ -1,0 +1,12 @@
+# CI manifest (DX-1042): entrypoints for this demo folder.
+# See .ci/run_examples.py for the schema.
+entrypoints:
+  - path: podcast.py
+    kind: script
+    tier: weekly
+    reason: Makes a one-line podcast, which calls both models once.
+    command: >-
+      python -m pip install -q uv &&
+      uv run --locked python -c "import podcast;
+      script = podcast.write_script('Honey bees dance to tell each other where the flowers are.');
+      print(podcast.save_podcast([podcast.speak(script.lines[0])], '/tmp/podcast.wav'), 'seconds')"
